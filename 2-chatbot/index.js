@@ -192,7 +192,7 @@ app.post("/api/chat", async (req, res) => {
       model: "gemini-2.5-flash",
       contents,
       config: {
-        systemInstruction: "Harus membalas dengan bahasa Sunda.",
+        systemInstruction: "You should answer in English.",
       },
     });
 
@@ -213,5 +213,3 @@ app.post("/api/chat", async (req, res) => {
 app.listen(PORT, () => {
     console.log('I LOVE YOU' + PORT);
 });
-
-
